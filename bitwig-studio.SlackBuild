@@ -2,7 +2,8 @@
 
 # Slackware build script for bitwig-studio
 
-# Copyright 2024-, Antonio Leal, Porto Salvo, Oeiras, Portugal
+# Copyright 2026- Erik R Evans, Columbus, Georgia, USA
+# Copyright 2024 Antonio Leal, Porto Salvo, Oeiras, Portugal
 # Copyright 2023 Martin Bångens Sweden
 # All rights reserved.
 #
@@ -26,7 +27,7 @@
 cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=bitwig-studio
-VERSION=${VERSION:-6.1.10}
+VERSION=${VERSION:-MAJOR.MINOR.PATCH}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 PKGTYPE=${PKGTYPE:-tgz}
