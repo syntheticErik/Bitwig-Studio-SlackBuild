@@ -17,4 +17,4 @@ This file was changed within the .deb at some point; line 38 in my repack reads
 bsdtar -xf bitwig-studio/data.tar.zst -C $PKG
 ```
 
-My repack is otherwise unchanged from the SlackBuilds.org version, all credit for the original to Antonio Leal.
+My repack is otherwise unchanged from the SlackBuilds.org version, all credit for the original to Antonio Leal and Martin Bångens.
